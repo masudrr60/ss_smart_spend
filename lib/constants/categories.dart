@@ -10,7 +10,6 @@ class ExpenseCategories {
     'Entertainment',
     'Other',
   ];
-
   static Map<String, IconData> categoryIcons = {
     'Food': Icons.restaurant,
     'Transport': Icons.directions_car,

@@ -28,7 +28,7 @@ class Expense {
   factory Expense.fromJson(Map<String, dynamic> json) {
     return Expense(
       id: json['id'],
-      amount: json['amount'].toDouble(),
+      amount: json['amount'],
       date: DateTime.parse(json['date']),
       notes: json['notes'],
       category: json['category'],

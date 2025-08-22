@@ -47,8 +47,8 @@ class _RegistrationScreenState extends State<RegistrationScreen> {
       if (response.user != null) {
         ScaffoldMessenger.of(context).showSnackBar(
           SnackBar(
-            duration: Duration(seconds: 2),
-            content: Text('Registration successful! Please log in.'),
+            duration: Duration(seconds: 4 ),
+            content: Text('Registration successful! check your mail and confirm your login .'),
             backgroundColor: Colors.green,
           ),
         );

@@ -7,8 +7,8 @@ class ExpenseController extends GetxController {
   final List<Expense> _expenses = <Expense>[].obs;
 
   double get monthlyBudget => _monthlyBudget.value;
-  List<Expense> get expenses => _expenses.toList();
 
+  List<Expense> get expenses => _expenses.toList();
   double get totalSpending {
     return _expenses.fold(0.0, (sum, expense) => sum + expense.amount);
   }

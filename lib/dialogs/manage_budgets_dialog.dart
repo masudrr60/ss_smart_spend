@@ -18,7 +18,7 @@ class ManageBudgetsDialog {
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
                Text(
-                'Set your monthly spending limits to stay on track.',
+                'Set your monthly spending limits.',
                 style: TextStyle(
                   color: Colors.orange,
                   fontSize: 14,
